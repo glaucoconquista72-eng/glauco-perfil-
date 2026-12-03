@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entrelinhas: ideias, descobertas e inspiração para ler com calma.">
+  <meta name="theme-color" content="#526348">
+  <title>Entrelinhas — ideias para ler com calma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Entrelinhas, página inicial">entre<span>linhas</span>.</a>
+      <nav class="links" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#artigos">Artigos</a><a href="#sobre">Sobre</a></nav>
+      <a class="subscribe" href="#newsletter">Receba novidades <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="wrap hero" id="inicio" aria-labelledby="titulo-principal">
+      <div><p class="eyebrow">Um blog para desacelerar</p><h1 id="titulo-principal">Ideias para ler<br>com calma.</h1><p class="intro">Reflexões, pequenas descobertas e inspiração para encontrar beleza nas coisas simples do cotidiano.</p><a class="cta" href="#artigos">Explore os artigos <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-art" role="img" aria-label="Ilustração abstrata em tons naturais"><span class="sun"></span><span class="art-caption">um respiro no meio do dia</span></div>
+    </section>
+    <section class="wrap articles-section" id="artigos" aria-labelledby="titulo-artigos">
+      <div class="section-head"><div><p class="eyebrow">O que temos pensado</p><h2 id="titulo-artigos">Leituras recentes</h2></div><span>Histórias para guardar por perto</span></div>
+      <div class="toolbar"><div class="filters" aria-label="Filtrar artigos por categoria"><button class="filter active" type="button" data-filter="todos" aria-pressed="true">Todos</button><button class="filter" type="button" data-filter="Cotidiano" aria-pressed="false">Cotidiano</button><button class="filter" type="button" data-filter="Ideias" aria-pressed="false">Ideias</button><button class="filter" type="button" data-filter="Bem-estar" aria-pressed="false">Bem-estar</button></div><label class="search-label">Buscar artigos<input id="search" type="search" placeholder="Digite uma palavra…"></label></div>
+      <p id="db-status" class="status" role="status">Carregando artigos…</p>
+      <div class="grid" id="article-list" aria-live="polite"></div>
+      <p id="empty-state" class="empty hidden">Nenhum artigo encontrado. Tente outra busca ou categoria.</p>
+    </section>
+    <section class="wrap editor" id="novo-artigo" aria-labelledby="titulo-editor">
+      <div><p class="eyebrow">Seu espaço de escrita</p><h2 id="titulo-editor">Escreva um novo artigo</h2><p>Os artigos adicionados ficam salvos neste navegador usando IndexedDB.</p></div>
+      <form id="article-form" class="article-form">
+        <label for="post-title">Título</label><input id="post-title" name="title" maxlength="80" required placeholder="Ex.: Um dia com mais calma">
+        <label for="post-category">Categoria</label><select id="post-category" name="category" required><option value="">Escolha uma categoria</option><option>Cotidiano</option><option>Ideias</option><option>Bem-estar</option></select>
+        <label for="post-excerpt">Resumo</label><textarea id="post-excerpt" name="excerpt" rows="3" maxlength="180" required placeholder="Conte em poucas palavras sobre o texto…"></textarea>
+        <button class="cta" type="submit">Publicar artigo</button><p id="editor-message" class="form-note" role="status"></p>
+      </form>
+    </section>
+    <section class="wrap newsletter" id="newsletter" aria-labelledby="titulo-newsletter"><p class="eyebrow">Nossa carta</p><h2 id="titulo-newsletter">Uma carta de vez em quando.</h2><p>Novos textos e ideias direto no seu e-mail. Sem pressa, sem excesso.</p><form class="form" id="signup" novalidate><label class="visually-hidden" for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Seu melhor e-mail" required><button type="submit">Quero receber</button></form><p class="form-note" id="form-note" aria-live="polite"></p></section>
+  </main>
+  <footer id="sobre"><div class="wrap foot"><span>© <span id="year"></span> Entrelinhas. Feito com calma.</span><span>Um espaço para ideias, descobertas e pausas.</span></div></footer>
+</body>
+</html>
